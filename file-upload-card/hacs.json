@@ -1,0 +1,8 @@
+{
+  "name": "File Upload Card (Kassenzettel OCR)",
+  "filename": "dist/file-upload-card.js",
+  "content_in_root": false,
+  "domains": ["lovelace"],
+  "render_readme": true,
+  "country": "DE"
+}
